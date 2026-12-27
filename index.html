@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Personal Profile</h1>
+        <p>Welcome to my little corner of the internet!</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about" class="profile">
+            <h2>About Me</h2>
+
+            <img src="profile.jpg.jpg"
+     alt="A photograph of me"
+     class="profile-image">
+
+            <p>
+                Hello! My name is Olivia.
+                I am a student who loves learning new things,
+                exploring technology and developing new skills.
+                I enjoy being creative and challenging myself
+                to become better every day.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML and CSS</li>
+                <li>Communication</li>
+                <li>Problem Solving</li>
+                <li>Teamwork</li>
+            </ul>
+        </section>
+
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <p>
+                In my free time, I enjoy listening to music,
+                reading, exploring new technologies and
+                spending time with my friends.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name"
+                       required minlength="2">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age"
+                       min="1" max="100" required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                          placeholder="Write something..."
+                          required minlength="10"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Personal Profile. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
